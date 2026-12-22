@@ -17,11 +17,11 @@
         * [x] search icon need a field beside it
         * [x] topbar is too thick
         * [x] think about title of topbar or make no title at all?
-        * [ ] placement of Elements is all over the place
+        * [x] placement of Elements is all over the place
     * [x] cards need darker font
     * [ ] picture in recipe card -----> generate just a pack of symbols
+    * [ ] delete/less information in card
     * [ ] own button design
-    * [ ] own headline design
     * [ ] Loading Kringel Schnecke
 * [ ] Search Functionality
 * [ ] RecipeDetails Screen

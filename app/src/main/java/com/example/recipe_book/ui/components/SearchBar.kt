@@ -1,5 +1,6 @@
 package com.example.recipe_book.ui.theme.com.example.recipe_book.ui.components
 
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.text.input.rememberTextFieldState
 import androidx.compose.foundation.text.input.setTextAndPlaceCursorAtEnd
 import androidx.compose.material.icons.Icons
@@ -9,12 +10,11 @@ import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.SearchBar
 import androidx.compose.material3.SearchBarDefaults
-import androidx.compose.material3.Text
 import androidx.compose.material3.rememberSearchBarState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.semantics.clearAndSetSemantics
+import androidx.compose.ui.unit.dp
 import com.example.recipe_book.ui.theme.Mauve80
 
 import kotlinx.coroutines.launch
@@ -29,12 +29,10 @@ fun SimpleSearchBar() {
     val inputField =
         @Composable {
             SearchBarDefaults.InputField(
+                modifier = Modifier.height(42.dp),
                 textFieldState = textFieldState,
                 searchBarState = searchBarState,
                 onSearch = { scope.launch { searchBarState.animateToCollapsed() } },
-                placeholder = {
-                    Text(modifier = Modifier.clearAndSetSemantics {}, text = "Search")
-                },
                 leadingIcon = { Icon(Icons.Filled.Search, contentDescription = "Search") },
                 colors = SearchBarDefaults.inputFieldColors(unfocusedContainerColor = Mauve80
             ),

@@ -38,7 +38,7 @@ fun TopBar(
         Column(
             modifier = Modifier
                 .windowInsetsPadding(TopAppBarDefaults.windowInsets) // Respect the status bar -> prevents searchbar to be hidden behind systembar
-                .padding(6.dp)
+                .padding(vertical = 4.dp)
         ) {
             Image(
                 painter = painterResource(id = R.drawable.recipe_banner),

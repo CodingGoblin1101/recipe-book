@@ -21,7 +21,6 @@ fun RecipesColumn(products: ProductResponse) {
     LazyColumn(
         modifier = Modifier
             .fillMaxSize()
-            .padding(top = 30.dp)
     ) {
         items(products.data.size) { recipeIndex->
         val recipe = products.data[recipeIndex]
