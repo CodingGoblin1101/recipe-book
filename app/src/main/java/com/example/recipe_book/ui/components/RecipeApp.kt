@@ -39,7 +39,6 @@ fun RecipeAppContent(viewModel: RecipesViewModel, navController: NavHostControll
                     }
                     launchSingleTop = true
                 } },
-            onSearchClick = { /*TODO*/ },
         ) },
         floatingActionButton = { ActionButton { navigateToAddRecipeScreen(navController, 1) } },
         floatingActionButtonPosition = FabPosition.End

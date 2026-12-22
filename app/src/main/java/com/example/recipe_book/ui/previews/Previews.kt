@@ -34,7 +34,7 @@ val mockData = ProductResponse(
 @Composable
 fun TopBarPreview() {
     RecipebookTheme {
-        TopBar(onHomeClick = {}, onSearchClick = {})
+        TopBar(onHomeClick = {})
     }
 }
 

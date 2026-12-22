@@ -6,10 +6,8 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.windowInsetsPadding
-import androidx.compose.foundation.text.input.TextFieldState
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Home
-import androidx.compose.material.icons.filled.Search
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
@@ -25,12 +23,12 @@ import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.unit.dp
 import com.example.recipe_book.R
+import com.example.recipe_book.ui.theme.com.example.recipe_book.ui.components.SimpleSearchBar
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun TopBar(
     onHomeClick: () -> Unit,
-    onSearchClick: () -> Unit
 ) {
     // Use a Surface to provide background and elevation similar to a TopAppBar
     Surface(
@@ -40,6 +38,7 @@ fun TopBar(
         Column(
             modifier = Modifier
                 .windowInsetsPadding(TopAppBarDefaults.windowInsets) // Respect the status bar -> prevents searchbar to be hidden behind systembar
+                .padding(6.dp)
         ) {
             Image(
                 painter = painterResource(id = R.drawable.recipe_banner),
@@ -49,9 +48,7 @@ fun TopBar(
             )
             TopAppBar(
                 windowInsets = TopAppBarDefaults.windowInsets,
-                title = {
-
-                },
+                title = {},
                 navigationIcon =
                     {
                         Row(
@@ -67,13 +64,7 @@ fun TopBar(
                             ) {
                                 Icon(Icons.Filled.Home, contentDescription = "Home")
                             }
-                            Icon(Icons.Filled.Search, contentDescription = "Search")
-
-                            SimpleSearchBar(
-                                textFieldState = TextFieldState(),
-                                onSearch = {},
-                                modifier = Modifier.weight(1f)
-                            )
+                            SimpleSearchBar()
                         }
                     }
             )

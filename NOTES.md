@@ -60,7 +60,7 @@ https://www.youtube.com/watch?v=0bZDPsaB7GY&list
 ---
 ## Nice-to-Know
 
-* HttpRoute contains only the Google App Script URL
+* HttpRoute contains only the Google Apps Script URL
 * works in emulator
 * loading needed, otherwise apps crashes //TODO: Why this?
 

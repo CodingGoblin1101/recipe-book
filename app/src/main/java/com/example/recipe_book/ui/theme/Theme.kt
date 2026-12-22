@@ -55,10 +55,10 @@ private val DarkColorScheme = darkColorScheme(
     tertiaryContainer = Color(0xFF684B40),
     onTertiaryContainer = Color(0xFFFFE8DE),
 
-    background = Color(0xFF836C82),
+    background = Mauve80,
     onBackground = Color(0xFFF3EDF4),
 
-    surface = Color(0xFF836C82),
+    surface = Mauve80,
     onSurface = Color(0xFFF3EDF4),
     surfaceVariant = Color(0xFF39313D),
     onSurfaceVariant = Color(0xFFD0C3D2),

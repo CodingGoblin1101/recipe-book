@@ -31,7 +31,7 @@ com.example.recipe_book
 
 ## High-Level-Architecture
 
-* **Model/Data**: Services, API definitions
+* **Model/Data**: Services, API (Google Apps Script)
 * **View/UI (Jetpack Compose)**: UI rendering, navigation, local validation
 * **ViewModel**: State management, UI logic, calling use cases/repository
 

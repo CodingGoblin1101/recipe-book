@@ -4,7 +4,7 @@ import androidx.compose.ui.graphics.Color
 
 // Primary palette
 val Mauve40 = Color(0xFF927C9D)
-val Mauve80 = Color(0xFFD6C4DC)
+val Mauve80 = Color(0xFF836C82)
 val Lavender95 = Color(0xFFF3EDF4)
 
 // Warm accent colors
